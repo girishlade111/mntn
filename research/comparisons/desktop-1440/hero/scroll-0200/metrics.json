@@ -1,0 +1,19 @@
+{
+  "referenceDimensions": {
+    "width": 1440,
+    "height": 900
+  },
+  "implementationDimensions": {
+    "width": 1440,
+    "height": 900
+  },
+  "comparedDimensions": {
+    "width": 1440,
+    "height": 900
+  },
+  "pixelmatchThreshold": 0.1,
+  "diffPixels": 207615,
+  "totalPixels": 1296000,
+  "diffPercent": 16.0197,
+  "ssim": 0.566511
+}

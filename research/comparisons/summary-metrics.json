@@ -1,0 +1,325 @@
+{
+  "desktop-1440/hero/default": {
+    "referenceDimensions": {
+      "width": 1440,
+      "height": 900
+    },
+    "implementationDimensions": {
+      "width": 1440,
+      "height": 900
+    },
+    "comparedDimensions": {
+      "width": 1440,
+      "height": 900
+    },
+    "pixelmatchThreshold": 0.1,
+    "diffPixels": 739,
+    "totalPixels": 1296000,
+    "diffPercent": 0.057,
+    "ssim": 0.992273
+  },
+  "desktop-1440/full-page": {
+    "referenceDimensions": {
+      "width": 1440,
+      "height": 4436
+    },
+    "implementationDimensions": {
+      "width": 1440,
+      "height": 4436
+    },
+    "comparedDimensions": {
+      "width": 1440,
+      "height": 4436
+    },
+    "pixelmatchThreshold": 0.1,
+    "diffPixels": 1753,
+    "totalPixels": 6387840,
+    "diffPercent": 0.0274,
+    "ssim": 0.995307
+  },
+  "desktop-1440/hero/scroll-0000": {
+    "referenceDimensions": {
+      "width": 1440,
+      "height": 900
+    },
+    "implementationDimensions": {
+      "width": 1440,
+      "height": 900
+    },
+    "comparedDimensions": {
+      "width": 1440,
+      "height": 900
+    },
+    "pixelmatchThreshold": 0.1,
+    "diffPixels": 739,
+    "totalPixels": 1296000,
+    "diffPercent": 0.057,
+    "ssim": 0.992273
+  },
+  "desktop-1440/hero/scroll-0100": {
+    "referenceDimensions": {
+      "width": 1440,
+      "height": 900
+    },
+    "implementationDimensions": {
+      "width": 1440,
+      "height": 900
+    },
+    "comparedDimensions": {
+      "width": 1440,
+      "height": 900
+    },
+    "pixelmatchThreshold": 0.1,
+    "diffPixels": 210829,
+    "totalPixels": 1296000,
+    "diffPercent": 16.2677,
+    "ssim": 0.589118
+  },
+  "desktop-1440/hero/scroll-0200": {
+    "referenceDimensions": {
+      "width": 1440,
+      "height": 900
+    },
+    "implementationDimensions": {
+      "width": 1440,
+      "height": 900
+    },
+    "comparedDimensions": {
+      "width": 1440,
+      "height": 900
+    },
+    "pixelmatchThreshold": 0.1,
+    "diffPixels": 207615,
+    "totalPixels": 1296000,
+    "diffPercent": 16.0197,
+    "ssim": 0.566511
+  },
+  "desktop-1440/hero/scroll-0300": {
+    "referenceDimensions": {
+      "width": 1440,
+      "height": 900
+    },
+    "implementationDimensions": {
+      "width": 1440,
+      "height": 900
+    },
+    "comparedDimensions": {
+      "width": 1440,
+      "height": 900
+    },
+    "pixelmatchThreshold": 0.1,
+    "diffPixels": 257535,
+    "totalPixels": 1296000,
+    "diffPercent": 19.8715,
+    "ssim": 0.552435
+  },
+  "desktop-1440/hero/scroll-0500": {
+    "referenceDimensions": {
+      "width": 1440,
+      "height": 900
+    },
+    "implementationDimensions": {
+      "width": 1440,
+      "height": 900
+    },
+    "comparedDimensions": {
+      "width": 1440,
+      "height": 900
+    },
+    "pixelmatchThreshold": 0.1,
+    "diffPixels": 265026,
+    "totalPixels": 1296000,
+    "diffPercent": 20.4495,
+    "ssim": 0.658712
+  },
+  "desktop-1440/hero/scroll-0750": {
+    "referenceDimensions": {
+      "width": 1440,
+      "height": 900
+    },
+    "implementationDimensions": {
+      "width": 1440,
+      "height": 900
+    },
+    "comparedDimensions": {
+      "width": 1440,
+      "height": 900
+    },
+    "pixelmatchThreshold": 0.1,
+    "diffPixels": 142362,
+    "totalPixels": 1296000,
+    "diffPercent": 10.9847,
+    "ssim": 0.850503
+  },
+  "desktop-1440/hero/scroll-1000": {
+    "referenceDimensions": {
+      "width": 1440,
+      "height": 900
+    },
+    "implementationDimensions": {
+      "width": 1440,
+      "height": 900
+    },
+    "comparedDimensions": {
+      "width": 1440,
+      "height": 900
+    },
+    "pixelmatchThreshold": 0.1,
+    "diffPixels": 1014,
+    "totalPixels": 1296000,
+    "diffPercent": 0.0782,
+    "ssim": 0.987953
+  },
+  "desktop-1920/hero": {
+    "referenceDimensions": {
+      "width": 1920,
+      "height": 1080
+    },
+    "implementationDimensions": {
+      "width": 1920,
+      "height": 1080
+    },
+    "comparedDimensions": {
+      "width": 1920,
+      "height": 1080
+    },
+    "pixelmatchThreshold": 0.1,
+    "diffPixels": 1851657,
+    "totalPixels": 2073600,
+    "diffPercent": 89.2967,
+    "ssim": 0.330354
+  },
+  "desktop-1920/full-page": {
+    "referenceDimensions": {
+      "width": 1920,
+      "height": 4616
+    },
+    "implementationDimensions": {
+      "width": 1920,
+      "height": 4616
+    },
+    "comparedDimensions": {
+      "width": 1920,
+      "height": 4616
+    },
+    "pixelmatchThreshold": 0.1,
+    "diffPixels": 1512149,
+    "totalPixels": 8862720,
+    "diffPercent": 17.0619,
+    "ssim": 0.859047
+  },
+  "desktop-1280/hero": {
+    "referenceDimensions": {
+      "width": 1280,
+      "height": 800
+    },
+    "implementationDimensions": {
+      "width": 1280,
+      "height": 800
+    },
+    "comparedDimensions": {
+      "width": 1280,
+      "height": 800
+    },
+    "pixelmatchThreshold": 0.1,
+    "diffPixels": 195982,
+    "totalPixels": 1024000,
+    "diffPercent": 19.1389,
+    "ssim": 0.555886
+  },
+  "desktop-1280/full-page": {
+    "referenceDimensions": {
+      "width": 1280,
+      "height": 4336
+    },
+    "implementationDimensions": {
+      "width": 1280,
+      "height": 4336
+    },
+    "comparedDimensions": {
+      "width": 1280,
+      "height": 4336
+    },
+    "pixelmatchThreshold": 0.1,
+    "diffPixels": 6745,
+    "totalPixels": 5550080,
+    "diffPercent": 0.1215,
+    "ssim": 0.994122
+  },
+  "tablet-768/hero": {
+    "referenceDimensions": {
+      "width": 768,
+      "height": 1024
+    },
+    "implementationDimensions": {
+      "width": 768,
+      "height": 1024
+    },
+    "comparedDimensions": {
+      "width": 768,
+      "height": 1024
+    },
+    "pixelmatchThreshold": 0.1,
+    "diffPixels": 4965,
+    "totalPixels": 786432,
+    "diffPercent": 0.6313,
+    "ssim": 0.988302
+  },
+  "tablet-768/full-page": {
+    "referenceDimensions": {
+      "width": 768,
+      "height": 4626
+    },
+    "implementationDimensions": {
+      "width": 768,
+      "height": 4626
+    },
+    "comparedDimensions": {
+      "width": 768,
+      "height": 4626
+    },
+    "pixelmatchThreshold": 0.1,
+    "diffPixels": 5979,
+    "totalPixels": 3552768,
+    "diffPercent": 0.1683,
+    "ssim": 0.994979
+  },
+  "mobile-390/hero": {
+    "referenceDimensions": {
+      "width": 390,
+      "height": 844
+    },
+    "implementationDimensions": {
+      "width": 390,
+      "height": 844
+    },
+    "comparedDimensions": {
+      "width": 390,
+      "height": 844
+    },
+    "pixelmatchThreshold": 0.1,
+    "diffPixels": 3366,
+    "totalPixels": 329160,
+    "diffPercent": 1.0226,
+    "ssim": 0.985229
+  },
+  "mobile-390/full-page": {
+    "referenceDimensions": {
+      "width": 390,
+      "height": 4308
+    },
+    "implementationDimensions": {
+      "width": 390,
+      "height": 4308
+    },
+    "comparedDimensions": {
+      "width": 390,
+      "height": 4308
+    },
+    "pixelmatchThreshold": 0.1,
+    "diffPixels": 3619,
+    "totalPixels": 1680120,
+    "diffPercent": 0.2154,
+    "ssim": 0.98453
+  }
+}

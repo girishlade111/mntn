@@ -1,0 +1,52 @@
+{
+  "desktop-1920": {
+    "scrollWidth": 1920,
+    "innerWidth": 1920,
+    "scrollHeight": 4616,
+    "h1FontSize": "75px",
+    "h2FontSize": "64px",
+    "navLinksVisible": "block",
+    "footer02Visible": "flex",
+    "heroSectionHeight": 1080
+  },
+  "desktop-1280": {
+    "scrollWidth": 1280,
+    "innerWidth": 1280,
+    "scrollHeight": 4336,
+    "h1FontSize": "75px",
+    "h2FontSize": "64px",
+    "navLinksVisible": "block",
+    "footer02Visible": "flex",
+    "heroSectionHeight": 800
+  },
+  "tablet-991": {
+    "scrollWidth": 991,
+    "innerWidth": 991,
+    "scrollHeight": 4626,
+    "h1FontSize": "58px",
+    "h2FontSize": "64px",
+    "navLinksVisible": "block",
+    "footer02Visible": "none",
+    "heroSectionHeight": 1024
+  },
+  "tablet-768": {
+    "scrollWidth": 768,
+    "innerWidth": 768,
+    "scrollHeight": 4626,
+    "h1FontSize": "58px",
+    "h2FontSize": "64px",
+    "navLinksVisible": "block",
+    "footer02Visible": "none",
+    "heroSectionHeight": 1024
+  },
+  "mobile-390": {
+    "scrollWidth": 390,
+    "innerWidth": 390,
+    "scrollHeight": 4308,
+    "h1FontSize": "48px",
+    "h2FontSize": "40px",
+    "navLinksVisible": "none",
+    "footer02Visible": "none",
+    "heroSectionHeight": 1000
+  }
+}

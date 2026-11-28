@@ -1,0 +1,131 @@
+{
+  "fontsSummary": [
+    {
+      "family": "webflow-icons",
+      "weight": "normal",
+      "style": "normal",
+      "status": "unloaded"
+    },
+    {
+      "family": "Sans Serif",
+      "weight": "700",
+      "style": "normal",
+      "status": "loaded"
+    },
+    {
+      "family": "Sans Serif",
+      "weight": "800",
+      "style": "normal",
+      "status": "loaded"
+    },
+    {
+      "family": "Sans Serif",
+      "weight": "500",
+      "style": "normal",
+      "status": "loaded"
+    },
+    {
+      "family": "Serif Display",
+      "weight": "600",
+      "style": "normal",
+      "status": "loaded"
+    },
+    {
+      "family": "Serif Display",
+      "weight": "700",
+      "style": "normal",
+      "status": "unloaded"
+    }
+  ],
+  "platformFonts": {
+    ".mntn-logo": [],
+    ".nav-link.nav": [
+      {
+        "familyName": "Gilroy Bold",
+        "postScriptName": "Gilroy-Bold",
+        "isCustomFont": true,
+        "glyphCount": 9
+      }
+    ],
+    ".heading-tagline": [
+      {
+        "familyName": "Gilroy ExtraBold",
+        "postScriptName": "Gilroy-ExtraBold",
+        "isCustomFont": true,
+        "glyphCount": 14
+      }
+    ],
+    ".h1-title": [
+      {
+        "familyName": "Chronicle Display",
+        "postScriptName": "ChronicleDisplay-Semi",
+        "isCustomFont": true,
+        "glyphCount": 40
+      }
+    ],
+    ".count": [
+      {
+        "familyName": "Gilroy Bold",
+        "postScriptName": "Gilroy-Bold",
+        "isCustomFont": true,
+        "glyphCount": 2
+      }
+    ],
+    ".head": [
+      {
+        "familyName": "Chronicle Display",
+        "postScriptName": "ChronicleDisplay-Semi",
+        "isCustomFont": true,
+        "glyphCount": 28
+      }
+    ],
+    ".content-text p": [
+      {
+        "familyName": "Gilroy Medium",
+        "postScriptName": "Gilroy-Medium",
+        "isCustomFont": true,
+        "glyphCount": 326
+      }
+    ],
+    ".link-to.hero.more": [
+      {
+        "familyName": "Gilroy Bold",
+        "postScriptName": "Gilroy-Bold",
+        "isCustomFont": true,
+        "glyphCount": 9
+      }
+    ],
+    ".footer-text": [
+      {
+        "familyName": "Gilroy Medium",
+        "postScriptName": "Gilroy-Medium",
+        "isCustomFont": true,
+        "glyphCount": 64
+      }
+    ],
+    ".footer-links h4": [
+      {
+        "familyName": "Gilroy Bold",
+        "postScriptName": "Gilroy-Bold",
+        "isCustomFont": true,
+        "glyphCount": 16
+      }
+    ],
+    ".footer-link": [
+      {
+        "familyName": "Gilroy Medium",
+        "postScriptName": "Gilroy-Medium",
+        "isCustomFont": true,
+        "glyphCount": 10
+      }
+    ],
+    ".copyright": [
+      {
+        "familyName": "Gilroy Medium",
+        "postScriptName": "Gilroy-Medium",
+        "isCustomFont": true,
+        "glyphCount": 70
+      }
+    ]
+  }
+}

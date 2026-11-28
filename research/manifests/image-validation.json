@@ -1,0 +1,380 @@
+{
+  "hg": {
+    "master": {
+      "path": "assets-source/original/hero/HG.png",
+      "bytes": 698090,
+      "sha256": "4cb033844ec1315a94dad998819d89028a4f37a0dc4eadf9ebcb7ce23e79fdf5",
+      "width": 1920,
+      "height": 1513,
+      "aspectRatio": 1.269,
+      "mode": "P",
+      "format": "PNG",
+      "hasAlpha": true,
+      "alphaExtrema": [
+        0,
+        255
+      ],
+      "alphaBounds": [
+        0,
+        0,
+        1920,
+        1513
+      ],
+      "transparentRowsTop": 0,
+      "transparentRowsBottom": 0,
+      "bottomEdgeCenterPixel": [
+        71,
+        112,
+        76,
+        0
+      ],
+      "iccProfile": false
+    },
+    "webflow": {
+      "path": "research/reference/webflow-images/HG.png",
+      "bytes": 698090,
+      "sha256": "4cb033844ec1315a94dad998819d89028a4f37a0dc4eadf9ebcb7ce23e79fdf5",
+      "width": 1920,
+      "height": 1513,
+      "aspectRatio": 1.269,
+      "mode": "P",
+      "format": "PNG",
+      "hasAlpha": true,
+      "alphaExtrema": [
+        0,
+        255
+      ],
+      "alphaBounds": [
+        0,
+        0,
+        1920,
+        1513
+      ],
+      "transparentRowsTop": 0,
+      "transparentRowsBottom": 0,
+      "bottomEdgeCenterPixel": [
+        71,
+        112,
+        76,
+        0
+      ],
+      "iccProfile": false
+    },
+    "exactBinaryMatch": true
+  },
+  "mg": {
+    "master": {
+      "path": "assets-source/original/hero/MG.png",
+      "bytes": 1145749,
+      "sha256": "835253025046d42212dba693ac4df4490424ff2e4526489738a722573f945a8f",
+      "width": 1920,
+      "height": 1423,
+      "aspectRatio": 1.3493,
+      "mode": "P",
+      "format": "PNG",
+      "hasAlpha": true,
+      "alphaExtrema": [
+        0,
+        255
+      ],
+      "alphaBounds": [
+        0,
+        1,
+        1920,
+        1423
+      ],
+      "transparentRowsTop": 1,
+      "transparentRowsBottom": 0,
+      "bottomEdgeCenterPixel": [
+        71,
+        112,
+        76,
+        0
+      ],
+      "iccProfile": false
+    },
+    "webflow": {
+      "path": "research/reference/webflow-images/MG.png",
+      "bytes": 1145749,
+      "sha256": "835253025046d42212dba693ac4df4490424ff2e4526489738a722573f945a8f",
+      "width": 1920,
+      "height": 1423,
+      "aspectRatio": 1.3493,
+      "mode": "P",
+      "format": "PNG",
+      "hasAlpha": true,
+      "alphaExtrema": [
+        0,
+        255
+      ],
+      "alphaBounds": [
+        0,
+        1,
+        1920,
+        1423
+      ],
+      "transparentRowsTop": 1,
+      "transparentRowsBottom": 0,
+      "bottomEdgeCenterPixel": [
+        71,
+        112,
+        76,
+        0
+      ],
+      "iccProfile": false
+    },
+    "exactBinaryMatch": true
+  },
+  "vg": {
+    "master": {
+      "path": "assets-source/original/hero/VG.png",
+      "bytes": 484656,
+      "sha256": "ff189bfb9f9a84fab8c2a4dc73bed75a948d2bec8d15d8b6fae0e6f13799bba3",
+      "width": 1920,
+      "height": 2104,
+      "aspectRatio": 0.9125,
+      "mode": "P",
+      "format": "PNG",
+      "hasAlpha": true,
+      "alphaExtrema": [
+        0,
+        255
+      ],
+      "alphaBounds": [
+        0,
+        1,
+        1920,
+        2104
+      ],
+      "transparentRowsTop": 1,
+      "transparentRowsBottom": 0,
+      "bottomEdgeCenterPixel": [
+        11,
+        29,
+        38,
+        254
+      ],
+      "iccProfile": false
+    },
+    "webflow": {
+      "path": "research/reference/webflow-images/VG.png",
+      "bytes": 484656,
+      "sha256": "ff189bfb9f9a84fab8c2a4dc73bed75a948d2bec8d15d8b6fae0e6f13799bba3",
+      "width": 1920,
+      "height": 2104,
+      "aspectRatio": 0.9125,
+      "mode": "P",
+      "format": "PNG",
+      "hasAlpha": true,
+      "alphaExtrema": [
+        0,
+        255
+      ],
+      "alphaBounds": [
+        0,
+        1,
+        1920,
+        2104
+      ],
+      "transparentRowsTop": 1,
+      "transparentRowsBottom": 0,
+      "bottomEdgeCenterPixel": [
+        11,
+        29,
+        38,
+        254
+      ],
+      "iccProfile": false
+    },
+    "exactBinaryMatch": true
+  },
+  "01": {
+    "master": {
+      "path": "assets-source/original/editorial/01.png",
+      "bytes": 500999,
+      "sha256": "a74d95b04ce173517ea37f0559916527c58aee5c98a65c18ac201155372d32b9",
+      "width": 480,
+      "height": 700,
+      "aspectRatio": 0.6857,
+      "mode": "RGBA",
+      "format": "PNG",
+      "hasAlpha": true,
+      "alphaExtrema": [
+        255,
+        255
+      ],
+      "alphaBounds": [
+        0,
+        0,
+        480,
+        700
+      ],
+      "transparentRowsTop": 0,
+      "transparentRowsBottom": 0,
+      "bottomEdgeCenterPixel": [
+        168,
+        175,
+        128,
+        255
+      ],
+      "iccProfile": false
+    },
+    "webflow": {
+      "path": "research/reference/webflow-images/01.png",
+      "bytes": 500999,
+      "sha256": "a74d95b04ce173517ea37f0559916527c58aee5c98a65c18ac201155372d32b9",
+      "width": 480,
+      "height": 700,
+      "aspectRatio": 0.6857,
+      "mode": "RGBA",
+      "format": "PNG",
+      "hasAlpha": true,
+      "alphaExtrema": [
+        255,
+        255
+      ],
+      "alphaBounds": [
+        0,
+        0,
+        480,
+        700
+      ],
+      "transparentRowsTop": 0,
+      "transparentRowsBottom": 0,
+      "bottomEdgeCenterPixel": [
+        168,
+        175,
+        128,
+        255
+      ],
+      "iccProfile": false
+    },
+    "exactBinaryMatch": true
+  },
+  "02": {
+    "master": {
+      "path": "assets-source/original/editorial/02.png",
+      "bytes": 582669,
+      "sha256": "d9f6fd207c0f7f3dfdf8f2f2bd2255230a484719766cae95a4e6767bbfe6a3f1",
+      "width": 480,
+      "height": 700,
+      "aspectRatio": 0.6857,
+      "mode": "RGBA",
+      "format": "PNG",
+      "hasAlpha": true,
+      "alphaExtrema": [
+        255,
+        255
+      ],
+      "alphaBounds": [
+        0,
+        0,
+        480,
+        700
+      ],
+      "transparentRowsTop": 0,
+      "transparentRowsBottom": 0,
+      "bottomEdgeCenterPixel": [
+        118,
+        122,
+        109,
+        255
+      ],
+      "iccProfile": false
+    },
+    "webflow": {
+      "path": "research/reference/webflow-images/02.png",
+      "bytes": 582669,
+      "sha256": "d9f6fd207c0f7f3dfdf8f2f2bd2255230a484719766cae95a4e6767bbfe6a3f1",
+      "width": 480,
+      "height": 700,
+      "aspectRatio": 0.6857,
+      "mode": "RGBA",
+      "format": "PNG",
+      "hasAlpha": true,
+      "alphaExtrema": [
+        255,
+        255
+      ],
+      "alphaBounds": [
+        0,
+        0,
+        480,
+        700
+      ],
+      "transparentRowsTop": 0,
+      "transparentRowsBottom": 0,
+      "bottomEdgeCenterPixel": [
+        118,
+        122,
+        109,
+        255
+      ],
+      "iccProfile": false
+    },
+    "exactBinaryMatch": true
+  },
+  "03": {
+    "master": {
+      "path": "assets-source/original/editorial/03.png",
+      "bytes": 548430,
+      "sha256": "b22c8ff226c46a6015d2d352df9b175df8831e3a7a1194970ca7b0a50457fe38",
+      "width": 480,
+      "height": 700,
+      "aspectRatio": 0.6857,
+      "mode": "RGBA",
+      "format": "PNG",
+      "hasAlpha": true,
+      "alphaExtrema": [
+        255,
+        255
+      ],
+      "alphaBounds": [
+        0,
+        0,
+        480,
+        700
+      ],
+      "transparentRowsTop": 0,
+      "transparentRowsBottom": 0,
+      "bottomEdgeCenterPixel": [
+        76,
+        112,
+        102,
+        255
+      ],
+      "iccProfile": false
+    },
+    "webflow": {
+      "path": "research/reference/webflow-images/03.png",
+      "bytes": 548430,
+      "sha256": "b22c8ff226c46a6015d2d352df9b175df8831e3a7a1194970ca7b0a50457fe38",
+      "width": 480,
+      "height": 700,
+      "aspectRatio": 0.6857,
+      "mode": "RGBA",
+      "format": "PNG",
+      "hasAlpha": true,
+      "alphaExtrema": [
+        255,
+        255
+      ],
+      "alphaBounds": [
+        0,
+        0,
+        480,
+        700
+      ],
+      "transparentRowsTop": 0,
+      "transparentRowsBottom": 0,
+      "bottomEdgeCenterPixel": [
+        76,
+        112,
+        102,
+        255
+      ],
+      "iccProfile": false
+    },
+    "exactBinaryMatch": true
+  }
+}

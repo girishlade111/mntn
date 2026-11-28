@@ -58,7 +58,7 @@ async function inspectUrl(browser, name, url) {
   await cdp.send('DOM.enable');
   await cdp.send('CSS.enable');
 
-  await page.goto(url, { waitUntil: 'networkidle', timeout: 45000 });
+  await page.goto(url, { waitUntil: 'load', timeout: 45000 });
   await waitForPageReady(page);
 
   // Save top & full page at 1440x900
@@ -301,7 +301,9 @@ async function main() {
   const browser = await chromium.launch({ headless: true });
   try {
     await inspectUrl(browser, 'primary', PRIMARY_URL);
-    await inspectUrl(browser, 'webflow', WEBFLOW_URL);
+    if (process.argv.includes('--all')) {
+      await inspectUrl(browser, 'webflow', WEBFLOW_URL);
+    }
   } finally {
     await browser.close();
   }

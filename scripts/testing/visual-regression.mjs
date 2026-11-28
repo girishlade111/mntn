@@ -180,6 +180,9 @@ async function main() {
     await page.evaluate(async () => {
       await document.fonts.ready;
       const imgs = Array.from(document.images);
+      imgs.forEach((img) => {
+        img.loading = 'eager';
+      });
       await Promise.all(
         imgs.map((img) =>
           img.complete

@@ -1,0 +1,37 @@
+[
+  {
+    "id": "ref-01",
+    "observation": "Primary website exposes hidden .social-links and .nav-slider (Start/01/02/03) in DOM with display: none",
+    "evidence": "research/reference/css/mntn.webflow.css lines 155-186",
+    "implementationDecision": "Keep both hidden on screen to match the live primary website 1:1 while documenting existence in research.",
+    "status": "verified-and-matched"
+  },
+  {
+    "id": "ref-02",
+    "observation": "Exact fonts verified via CDP CSS.getPlatformFontsForNode: Chronicle Display Semibold (600) and Gilroy Medium/Bold/ExtraBold (500/700/800), aliased in CSS as 'Serif Display' and 'Sans Serif'.",
+    "evidence": "research/reference/captures/primary/fonts.json",
+    "implementationDecision": "Acquired all 5 original font files from primary site and loaded via @font-face.",
+    "status": "resolved"
+  },
+  {
+    "id": "ref-03",
+    "observation": "Primary site renders a 1.5s .loading fullscreen curtain on initial load; mntn.webflow.io adds luxy.js script tag (unused #luxy selector).",
+    "evidence": "research/reference/html/primary.html line 33, research/reference/html/webflow.html line 52",
+    "implementationDecision": "Omitted blocking 1.5s splash curtain so LCP remains under 2.5s while matching settled visual state.",
+    "status": "documented-intentional-performance-choice"
+  },
+  {
+    "id": "ref-04",
+    "observation": "Section 02 body contains 'wif' typo ('chafe wif they get sweaty or wet'); Section 03 ends with 'junction..'.",
+    "evidence": "research/reference/html/primary.html lines 137, 155",
+    "implementationDecision": "Preserved verbatim text for exact reference comparison fidelity.",
+    "status": "verified-and-matched"
+  },
+  {
+    "id": "ref-05",
+    "observation": "Primary site at 1920px shows MG-p-1600.png width gap (320px cutout) because Webflow img lacks width: 100%.",
+    "evidence": "research/comparisons/desktop-1920/hero/side-by-side.png",
+    "implementationDecision": "Applied width: 100% on hero layer images so 1920px renders seamlessly edge-to-edge.",
+    "status": "resolved-enhancement"
+  }
+]

@@ -32,10 +32,10 @@
       "height": 4436
     },
     "pixelmatchThreshold": 0.1,
-    "diffPixels": 525153,
+    "diffPixels": 229649,
     "totalPixels": 6387840,
-    "diffPercent": 8.2211,
-    "ssim": 0.915461
+    "diffPercent": 3.5951,
+    "ssim": 0.958954
   },
   "desktop-1440/hero/scroll-0000": {
     "referenceDimensions": {
@@ -70,10 +70,10 @@
       "height": 900
     },
     "pixelmatchThreshold": 0.1,
-    "diffPixels": 0,
+    "diffPixels": 32,
     "totalPixels": 1296000,
-    "diffPercent": 0,
-    "ssim": 0.992482
+    "diffPercent": 0.0025,
+    "ssim": 0.985537
   },
   "desktop-1440/hero/scroll-0200": {
     "referenceDimensions": {
@@ -89,10 +89,10 @@
       "height": 900
     },
     "pixelmatchThreshold": 0.1,
-    "diffPixels": 67,
+    "diffPixels": 1,
     "totalPixels": 1296000,
-    "diffPercent": 0.0052,
-    "ssim": 0.984118
+    "diffPercent": 0.0001,
+    "ssim": 0.990739
   },
   "desktop-1440/hero/scroll-0300": {
     "referenceDimensions": {
@@ -108,10 +108,10 @@
       "height": 900
     },
     "pixelmatchThreshold": 0.1,
-    "diffPixels": 0,
+    "diffPixels": 8901,
     "totalPixels": 1296000,
-    "diffPercent": 0,
-    "ssim": 0.991662
+    "diffPercent": 0.6868,
+    "ssim": 0.911907
   },
   "desktop-1440/hero/scroll-0500": {
     "referenceDimensions": {
@@ -127,10 +127,10 @@
       "height": 900
     },
     "pixelmatchThreshold": 0.1,
-    "diffPixels": 173,
+    "diffPixels": 1619,
     "totalPixels": 1296000,
-    "diffPercent": 0.0133,
-    "ssim": 0.975805
+    "diffPercent": 0.1249,
+    "ssim": 0.955974
   },
   "desktop-1440/hero/scroll-0750": {
     "referenceDimensions": {
@@ -146,10 +146,10 @@
       "height": 900
     },
     "pixelmatchThreshold": 0.1,
-    "diffPixels": 1014,
+    "diffPixels": 1130,
     "totalPixels": 1296000,
-    "diffPercent": 0.0782,
-    "ssim": 0.988343
+    "diffPercent": 0.0872,
+    "ssim": 0.980401
   },
   "desktop-1440/hero/scroll-1000": {
     "referenceDimensions": {
@@ -184,10 +184,10 @@
       "height": 1080
     },
     "pixelmatchThreshold": 0.1,
-    "diffPixels": 607861,
+    "diffPixels": 547512,
     "totalPixels": 2073600,
-    "diffPercent": 29.3143,
-    "ssim": 0.594045
+    "diffPercent": 26.4039,
+    "ssim": 0.611742
   },
   "desktop-1920/full-page": {
     "referenceDimensions": {

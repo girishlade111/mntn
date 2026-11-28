@@ -22,6 +22,19 @@ describe('heroParallax math', () => {
     expect(s.heroOpacity).toBe(0);
   });
 
+  it('interpolates linearly at intermediate scroll positions matching IX2 continuous scroll', () => {
+    const scrollRange = 3536;
+    const scrollY = 300;
+    const expectedNorm = scrollY / scrollRange / 0.2;
+    const s = computeHeroParallaxSample(scrollY, scrollRange);
+    expect(s.progress).toBeCloseTo(expectedNorm, 5);
+    expect(s.skyTranslatePct).toBeCloseTo(-60 * expectedNorm, 5);
+    expect(s.mountainsTranslatePct).toBeCloseTo(-30 * expectedNorm, 5);
+    expect(s.foregroundTranslatePct).toBeCloseTo(-10 * expectedNorm, 5);
+    expect(s.heroTranslatePct).toBeCloseTo(-60 * expectedNorm, 5);
+    expect(s.heroOpacity).toBeCloseTo(1 - expectedNorm, 5);
+  });
+
   it('evaluates cssEase monotonically on [0, 1]', () => {
     expect(cssEase(0)).toBe(0);
     expect(cssEase(1)).toBe(1);

@@ -46,15 +46,14 @@ export function computeHeroParallaxSample(scrollY: number, scrollRange: number):
     };
   }
   const pageProgress = Math.min(1, Math.max(0, scrollY / scrollRange));
-  // Webflow IX2 keyframes span 0% -> 20% of document scroll progress
+  // Webflow IX2 continuous scroll keyframes span 0% -> 20% of document scroll progress linearly
   const normalized = Math.min(1, Math.max(0, pageProgress / 0.2));
-  const eased = cssEase(normalized);
 
   return {
     progress: normalized,
-    skyTranslatePct: -60 * eased,
-    mountainsTranslatePct: -30 * eased,
-    foregroundTranslatePct: -10 * eased,
+    skyTranslatePct: -60 * normalized,
+    mountainsTranslatePct: -30 * normalized,
+    foregroundTranslatePct: -10 * normalized,
     heroTranslatePct: -60 * normalized,
     heroOpacity: 1 - normalized
   };
@@ -103,12 +102,11 @@ export function initHeroParallax(targets: ParallaxTargets): () => void {
   };
 
   const renderNormalized = (norm: number) => {
-    const eased = cssEase(norm);
     applySample({
       progress: norm,
-      skyTranslatePct: -60 * eased,
-      mountainsTranslatePct: -30 * eased,
-      foregroundTranslatePct: -10 * eased,
+      skyTranslatePct: -60 * norm,
+      mountainsTranslatePct: -30 * norm,
+      foregroundTranslatePct: -10 * norm,
       heroTranslatePct: -60 * norm,
       heroOpacity: 1 - norm
     });

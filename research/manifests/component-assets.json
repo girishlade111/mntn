@@ -1,0 +1,13 @@
+{
+  "LayeredMountainHero": ["hg", "mg", "vg"],
+  "HeroSkyLayer": ["hg"],
+  "HeroMountainLayer": ["mg"],
+  "HeroForegroundLayer": ["vg"],
+  "GuideSection01": ["01"],
+  "GuideSection02": ["02"],
+  "GuideSection03": ["03"],
+  "SiteHeader": ["mntn-logo", "account-icon"],
+  "HeroContent": ["arrow-down"],
+  "ReadMoreLink": ["arrow-right"],
+  "SiteFooter": ["mntn-logo"]
+}

@@ -7,7 +7,7 @@ export function renderSiteHeader(): string {
     .map(
       (item) => `<a href="${escapeHtml(item.href)}" class="nav-link nav">${escapeHtml(item.label)}</a>`
     )
-    .join('');
+    .join('\n');
 
   return `<header class="navbar">
   <div class="content-wrapper nav">

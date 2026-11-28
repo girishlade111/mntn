@@ -1,0 +1,113 @@
+[
+  {
+    "id": "sky-hg",
+    "pngBytes": 698090,
+    "variants": [
+      {
+        "width": 500,
+        "path": "public/assets/hero/sky-hg-500.webp",
+        "bytes": 17214
+      },
+      {
+        "width": 800,
+        "path": "public/assets/hero/sky-hg-800.webp",
+        "bytes": 32132
+      },
+      {
+        "width": 1080,
+        "path": "public/assets/hero/sky-hg-1080.webp",
+        "bytes": 49200
+      },
+      {
+        "width": 1920,
+        "path": "public/assets/hero/sky-hg-1920.webp",
+        "bytes": 112280
+      }
+    ]
+  },
+  {
+    "id": "mountains-mg",
+    "pngBytes": 1145749,
+    "variants": [
+      {
+        "width": 500,
+        "path": "public/assets/hero/mountains-mg-500.webp",
+        "bytes": 46712
+      },
+      {
+        "width": 800,
+        "path": "public/assets/hero/mountains-mg-800.webp",
+        "bytes": 100706
+      },
+      {
+        "width": 1080,
+        "path": "public/assets/hero/mountains-mg-1080.webp",
+        "bytes": 170866
+      },
+      {
+        "width": 1600,
+        "path": "public/assets/hero/mountains-mg-1600.webp",
+        "bytes": 319012
+      },
+      {
+        "width": 1920,
+        "path": "public/assets/hero/mountains-mg-1920.webp",
+        "bytes": 426198
+      }
+    ]
+  },
+  {
+    "id": "foreground-vg",
+    "pngBytes": 484656,
+    "variants": [
+      {
+        "width": 500,
+        "path": "public/assets/hero/foreground-vg-500.webp",
+        "bytes": 28350
+      },
+      {
+        "width": 800,
+        "path": "public/assets/hero/foreground-vg-800.webp",
+        "bytes": 63800
+      },
+      {
+        "width": 1920,
+        "path": "public/assets/hero/foreground-vg-1920.webp",
+        "bytes": 217124
+      }
+    ]
+  },
+  {
+    "id": "hiker-on-mountain-trail",
+    "pngBytes": 500999,
+    "variants": [
+      {
+        "width": 480,
+        "path": "public/assets/editorial/hiker-on-mountain-trail.webp",
+        "bytes": 51598
+      }
+    ]
+  },
+  {
+    "id": "alpine-rocky-ridge",
+    "pngBytes": 582669,
+    "variants": [
+      {
+        "width": 480,
+        "path": "public/assets/editorial/alpine-rocky-ridge.webp",
+        "bytes": 95558
+      }
+    ]
+  },
+  {
+    "id": "compass-mountain-navigation",
+    "pngBytes": 548430,
+    "variants": [
+      {
+        "width": 480,
+        "path": "public/assets/editorial/compass-mountain-navigation.webp",
+        "bytes": 62760
+      }
+    ]
+  }
+]

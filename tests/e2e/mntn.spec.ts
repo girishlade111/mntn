@@ -109,12 +109,13 @@ test.describe('MNTN Landing Page Functional, Accessibility & Performance Suite',
     expect(scrolled.mg.transform).not.toBe('none');
     expect(scrolled.vg.transform).not.toBe('none');
 
-    // Reverse scroll back to 0
+    // Reverse scroll back to 0 and wait for rAF smoothing to settle
     await page.evaluate(() => window.scrollTo({ top: 0, behavior: 'instant' }));
-    await page.waitForTimeout(600);
+    await expect
+      .poll(async () => (await getState()).hg.transform, { timeout: 2000 })
+      .toBe('matrix(1, 0, 0, 1, 0, 0)');
     const reversed = await getState();
-    expect(reversed.hero.opacity).toBeCloseTo(1, 2);
-    expect(reversed.hg.transform).toBe('matrix(1, 0, 0, 1, 0, 0)');
+    expect(reversed.hero.opacity).toBe(1);
 
     // Resize preserves synchronization
     await page.setViewportSize({ width: 1280, height: 800 });

@@ -1,0 +1,95 @@
+:root {
+  /* Core palette measured from primary reference (mntn.krystonschwarze.com) */
+  --color-background: #0b1d26;
+  --color-body-backdrop: rgba(3, 18, 26, 0.8);
+  --color-text: #ffffff;
+  --color-accent: #fbd784;
+  --color-number-composited: #24343c;
+  --opacity-section-number: 0.1;
+
+  /* Semantic surfaces and states */
+  --color-text-muted: rgba(255, 255, 255, 0.5);
+  --color-footer-copyright: rgba(255, 255, 255, 0.5);
+  --color-author-border: rgba(255, 255, 255, 0.3);
+  --color-author-border-hover: rgba(251, 215, 132, 0.3);
+  --color-focus: #fbd784;
+  --color-hero-overlay: rgba(11, 29, 38, 1);
+  --color-hero-fade: #0b1d26;
+  --color-progress-track: rgba(255, 255, 255, 0.4);
+  --color-progress-active: #ffffff;
+  --color-selection: #fbd784;
+  --color-wrapper-shadow: rgba(11, 29, 38, 0.4);
+
+  /* Typography */
+  --font-display: 'Serif Display', Georgia, serif;
+  --font-body: 'Sans Serif', Arial, sans-serif;
+  --font-brand: 'Serif Display', Georgia, serif;
+  --font-number: 'Sans Serif', Arial, sans-serif;
+
+  --text-hero: 75px;
+  --text-hero-tablet: 58px;
+  --text-hero-mobile: 48px;
+  --text-section-heading: 64px;
+  --text-section-heading-sm: 48px;
+  --text-section-heading-xs: 40px;
+  --text-paragraph: 16px;
+  --text-navigation: 16px;
+  --text-account: 16px;
+  --text-eyebrow: 14px;
+  --text-eyebrow-xs: 12px;
+  --text-read-more: 16px;
+  --text-section-number: 200px;
+  --text-footer-heading: 24px;
+  --text-footer-link: 16px;
+  --text-copyright: 16px;
+
+  --leading-hero: 120%;
+  --leading-heading: 110%;
+  --leading-body: 32px;
+  --leading-body-xs: 28px;
+  --leading-eyebrow: 24px;
+  --leading-footer: 32px;
+  --leading-number: 100%;
+
+  --tracking-eyebrow: 6px;
+  --tracking-eyebrow-xs: 4px;
+  --tracking-heading: 0em;
+
+  /* Layout & Spacing */
+  --container-site-max: 1920px;
+  --container-main: 1440px;
+  --container-hero-copy: 790px;
+  --container-hero-copy-tablet: 610px;
+  --container-hero-copy-xs: 350px;
+  --container-editorial-copy: 550px;
+  --container-footer-top: 290px;
+
+  --page-gutter: 80px;
+  --page-gutter-sm: 32px;
+  --page-gutter-xs: 24px;
+  --header-padding-top: 40px;
+
+  --editorial-gap-col: 81px;
+  --editorial-gap-row: 16px;
+  --editorial-section-mb: 280px;
+  --editorial-section-mb-tablet: 200px;
+  --editorial-section-mb-xs: 120px;
+  --editorial-pt: 200px;
+
+  --footer-mb: 200px;
+  --footer-mb-tablet: 80px;
+  --footer-links-gap-col: 64px;
+  --footer-links-gap-row: 32px;
+
+  --tagline-line-width: 72px;
+  --tagline-line-width-xs: 40px;
+  --tagline-line-height: 2px;
+  --tagline-line-gap: 24px;
+  --tagline-line-gap-xs: 16px;
+
+  --image-editorial-width: 480px;
+  --image-editorial-height: 680px;
+
+  /* Motion */
+  --transition-link: 200ms ease;
+}

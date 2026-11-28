@@ -177,6 +177,10 @@ async function main() {
     const page = await context.newPage();
 
     await page.goto(url, { waitUntil: 'networkidle' });
+    // Scroll briefly down and back to trigger lazy image decoding for full-page captures
+    await page.evaluate(() => window.scrollTo({ top: 2500, behavior: 'instant' }));
+    await page.waitForTimeout(200);
+    await page.evaluate(() => window.scrollTo({ top: 0, behavior: 'instant' }));
     await page.evaluate(async () => {
       await document.fonts.ready;
       const imgs = Array.from(document.images);
@@ -196,7 +200,7 @@ async function main() {
         )
       );
     });
-    await page.waitForTimeout(300);
+    await page.waitForTimeout(500);
 
     const tmpDir = path.join(COMP_DIR, '_tmp');
     ensureDir(tmpDir);

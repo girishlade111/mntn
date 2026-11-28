@@ -1,0 +1,50 @@
+[
+  {
+    "id": "vis-01",
+    "route": "/",
+    "viewport": "1440x900",
+    "section": "hero",
+    "component": "LayeredMountainHero",
+    "state": "scroll-0300",
+    "differenceType": "parallax-layer-height-and-easing",
+    "referenceValue": "hg height 1134.75px, mg height 1067.39px, vg height 1578px; linear IX2 interpolation",
+    "implementationValue": "initially constrained by bottom:0 on div wrapper + cssEase curve",
+    "observedDeviation": "27.6% diff at scroll-0300",
+    "rootCause": "Non-replaced div wrapper with bottom:0 constrained height to hero-section instead of natural aspect ratio; Webflow IX2 continuous scroll uses linear interpolation.",
+    "priority": "high",
+    "fix": "Removed bottom:0 from .hero-layer and switched computeHeroParallaxSample to linear normalized progress matching IX2.",
+    "status": "resolved"
+  },
+  {
+    "id": "vis-02",
+    "route": "/",
+    "viewport": "1440x900",
+    "section": "header",
+    "component": "SiteHeader",
+    "state": "default",
+    "differenceType": "inline-block-whitespace",
+    "referenceValue": "4px inter-link gap from HTML newline between inline-block anchors",
+    "implementationValue": "0px gap when joined with empty string",
+    "observedDeviation": "dx +/-4px on first/third nav link",
+    "rootCause": "Template literal joined nav anchors without whitespace.",
+    "priority": "medium",
+    "fix": "Joined nav links with newline in SiteHeader.ts -> dx: 0px across all 3 links.",
+    "status": "resolved"
+  },
+  {
+    "id": "vis-03",
+    "route": "/",
+    "viewport": "1920x1080",
+    "section": "hero",
+    "component": "HeroMountainLayer",
+    "state": "default",
+    "differenceType": "reference-srcset-artifact",
+    "referenceValue": "Primary reference MG-p-1600.png stops at 1600px on initial 1920px render",
+    "implementationValue": "Full 1920px edge-to-edge rendering via width: 100%",
+    "observedDeviation": "26.4% diff on 1920x1080 hero only (full-page is 0.0186% diff)",
+    "rootCause": "Live Webflow reference lacks width: 100% on .mg img when MG-p-1600 is selected.",
+    "priority": "low-intentional-fix",
+    "fix": "Retained width: 100% on .hero-layer img so 1920px does not show missing mountain seam.",
+    "status": "documented-intentional-improvement"
+  }
+]

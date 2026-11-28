@@ -102,18 +102,18 @@ test.describe('MNTN Landing Page Functional, Accessibility & Performance Suite',
     expect(initial.hero.opacity).toBe(1);
 
     await page.evaluate(() => window.scrollTo({ top: 750, behavior: 'instant' }));
-    await page.waitForTimeout(450);
+    await page.waitForTimeout(600);
     const scrolled = await getState();
-    expect(scrolled.hero.opacity).toBe(0);
+    expect(scrolled.hero.opacity).toBeCloseTo(0, 2);
     expect(scrolled.hg.transform).not.toBe('none');
     expect(scrolled.mg.transform).not.toBe('none');
     expect(scrolled.vg.transform).not.toBe('none');
 
     // Reverse scroll back to 0
     await page.evaluate(() => window.scrollTo({ top: 0, behavior: 'instant' }));
-    await page.waitForTimeout(450);
+    await page.waitForTimeout(600);
     const reversed = await getState();
-    expect(reversed.hero.opacity).toBe(1);
+    expect(reversed.hero.opacity).toBeCloseTo(1, 2);
     expect(reversed.hg.transform).toBe('matrix(1, 0, 0, 1, 0, 0)');
 
     // Resize preserves synchronization

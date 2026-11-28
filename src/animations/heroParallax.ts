@@ -120,12 +120,12 @@ export function initHeroParallax(targets: ParallaxTargets): () => void {
     }
     // Smoothing factor matching Webflow IX2 smoothing: 70
     const diff = targetProgress - currentProgress;
-    if (Math.abs(diff) < 0.0005) {
+    if (Math.abs(diff) < 0.002) {
       currentProgress = targetProgress;
       renderNormalized(currentProgress);
       return;
     }
-    currentProgress += diff * 0.28;
+    currentProgress += diff * 0.35;
     renderNormalized(currentProgress);
     rafId = window.requestAnimationFrame(tick);
   };

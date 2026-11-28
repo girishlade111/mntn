@@ -206,12 +206,12 @@ async function inspectUrl(browser, name, url) {
     };
   });
 
-  // Sample parallax across scroll positions
+  // Sample parallax across scroll positions (allow IX2 smoothing:70 to settle)
   const scrollTargets = [0, 50, 100, 200, 300, 400, 500, 600, 750, 900, 1000, 1200, 1500, 2000, 3000];
   const parallaxSamples = [];
   for (const sy of scrollTargets) {
-    await page.evaluate((y) => window.scrollTo(0, y), sy);
-    await page.waitForTimeout(120);
+    await page.evaluate((y) => window.scrollTo({ top: y, behavior: 'instant' }), sy);
+    await page.waitForTimeout(450);
     const sample = await page.evaluate(() => {
       const getInfo = (sel) => {
         const el = document.querySelector(sel);
@@ -255,7 +255,12 @@ async function inspectUrl(browser, name, url) {
     hash: window.location.hash
   }));
 
-  // Capture responsive viewports
+  // Capture responsive viewports (reset hash and scroll to top first)
+  await page.evaluate(() => {
+    history.replaceState(null, '', window.location.pathname);
+    window.scrollTo({ top: 0, behavior: 'instant' });
+  });
+  await page.waitForTimeout(450);
   const viewports = [
     { name: 'desktop-1920', width: 1920, height: 1080 },
     { name: 'desktop-1280', width: 1280, height: 800 },
@@ -266,8 +271,8 @@ async function inspectUrl(browser, name, url) {
   const responsiveReport = {};
   for (const vp of viewports) {
     await page.setViewportSize({ width: vp.width, height: vp.height });
-    await page.evaluate(() => window.scrollTo(0, 0));
-    await page.waitForTimeout(250);
+    await page.evaluate(() => window.scrollTo({ top: 0, behavior: 'instant' }));
+    await page.waitForTimeout(450);
     await page.screenshot({ path: path.join(dir, `${vp.name}-hero.png`), fullPage: false });
     await page.screenshot({ path: path.join(dir, `${vp.name}-full.png`), fullPage: true });
     responsiveReport[vp.name] = await page.evaluate(() => ({

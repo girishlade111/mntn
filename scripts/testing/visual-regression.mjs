@@ -1,6 +1,6 @@
 import fs from 'node:fs';
 import path from 'node:path';
-import { spawn } from 'node:child_process';
+import { execSync, spawn } from 'node:child_process';
 import { chromium } from 'playwright';
 import pixelmatch from 'pixelmatch';
 import { PNG } from 'pngjs';
@@ -217,7 +217,7 @@ async function main() {
     // 2. Parallax scroll states at 1440x900
     for (const sy of [0, 100, 200, 300, 500, 750, 1000]) {
       await page.evaluate((y) => window.scrollTo({ top: y, behavior: 'instant' }), sy);
-      await page.waitForTimeout(350);
+      await page.waitForTimeout(450);
       const tag = `scroll-${String(sy).padStart(4, '0')}`;
       const implShot = path.join(tmpDir, `${tag}.png`);
       await page.screenshot({ path: implShot });
@@ -324,7 +324,17 @@ async function main() {
 
     await browser.close();
   } finally {
-    previewProc.kill();
+    if (previewProc.pid) {
+      try {
+        if (process.platform === 'win32') {
+          execSync(`taskkill /pid ${previewProc.pid} /T /F`, { stdio: 'ignore' });
+        } else {
+          previewProc.kill('SIGTERM');
+        }
+      } catch {
+        // ignore
+      }
+    }
   }
 }
 

@@ -1,0 +1,42 @@
+[
+  {
+    "id": "home",
+    "referenceUrl": "https://mntn.krystonschwarze.com/",
+    "alternateReferenceUrl": "https://mntn.webflow.io/",
+    "localPath": "/",
+    "title": "MNTN | Landing Page",
+    "pageType": "editorial-landing-page",
+    "sectionIds": [
+      "hero",
+      "Content",
+      "guide-01",
+      "guide-02",
+      "guide-03",
+      "footer"
+    ],
+    "internalLinks": [
+      { "label": "MNTN Logo", "referenceHref": "#", "localHref": "#hero" },
+      { "label": "Equipment", "referenceHref": "#", "localHref": "#guide-02" },
+      { "label": "About us", "referenceHref": "#", "localHref": "#guide-01" },
+      { "label": "Blog", "referenceHref": "#", "localHref": "#guide-03" },
+      { "label": "Account", "referenceHref": "#", "localHref": "#footer" },
+      { "label": "scroll down", "referenceHref": "#Content", "localHref": "#Content" },
+      { "label": "read more (01)", "referenceHref": "#", "localHref": "#guide-01" },
+      { "label": "read more (02)", "referenceHref": "#", "localHref": "#guide-02" },
+      { "label": "read more (03)", "referenceHref": "#", "localHref": "#guide-03" }
+    ],
+    "externalLinks": [
+      {
+        "label": "Kryston Schwarze",
+        "referenceHref": "http://krystonschwarze.com",
+        "target": "_blank"
+      }
+    ],
+    "anchorTargets": ["#hero", "#Content", "#guide-01", "#guide-02", "#guide-03", "#footer"],
+    "assetIds": ["hg", "mg", "vg", "01", "02", "03", "mntn-logo", "account-icon", "arrow-down", "arrow-right", "favicon", "webclip"],
+    "animationIds": ["hero-parallax-mountains"],
+    "inspectionStatus": "verified-live-browser",
+    "implementationStatus": "implemented",
+    "verificationStatus": "verified"
+  }
+]

@@ -12,8 +12,8 @@
     "height": 900
   },
   "pixelmatchThreshold": 0.1,
-  "diffPixels": 190040,
+  "diffPixels": 141954,
   "totalPixels": 1296000,
-  "diffPercent": 14.6636,
-  "ssim": 0.568082
+  "diffPercent": 10.9532,
+  "ssim": 0.61513
 }

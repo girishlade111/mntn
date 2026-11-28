@@ -70,10 +70,10 @@
       "height": 900
     },
     "pixelmatchThreshold": 0.1,
-    "diffPixels": 190040,
+    "diffPixels": 141954,
     "totalPixels": 1296000,
-    "diffPercent": 14.6636,
-    "ssim": 0.568082
+    "diffPercent": 10.9532,
+    "ssim": 0.61513
   },
   "desktop-1440/hero/scroll-0200": {
     "referenceDimensions": {
@@ -89,10 +89,10 @@
       "height": 900
     },
     "pixelmatchThreshold": 0.1,
-    "diffPixels": 382367,
+    "diffPixels": 350955,
     "totalPixels": 1296000,
-    "diffPercent": 29.5036,
-    "ssim": 0.534991
+    "diffPercent": 27.0799,
+    "ssim": 0.561288
   },
   "desktop-1440/hero/scroll-0300": {
     "referenceDimensions": {
@@ -108,10 +108,10 @@
       "height": 900
     },
     "pixelmatchThreshold": 0.1,
-    "diffPixels": 358187,
+    "diffPixels": 347298,
     "totalPixels": 1296000,
-    "diffPercent": 27.6379,
-    "ssim": 0.541593
+    "diffPercent": 26.7977,
+    "ssim": 0.556073
   },
   "desktop-1440/hero/scroll-0500": {
     "referenceDimensions": {
@@ -127,10 +127,10 @@
       "height": 900
     },
     "pixelmatchThreshold": 0.1,
-    "diffPixels": 189747,
+    "diffPixels": 184783,
     "totalPixels": 1296000,
-    "diffPercent": 14.641,
-    "ssim": 0.70584
+    "diffPercent": 14.2579,
+    "ssim": 0.713004
   },
   "desktop-1440/hero/scroll-0750": {
     "referenceDimensions": {
@@ -184,10 +184,10 @@
       "height": 1080
     },
     "pixelmatchThreshold": 0.1,
-    "diffPixels": 1855574,
+    "diffPixels": 576261,
     "totalPixels": 2073600,
-    "diffPercent": 89.4856,
-    "ssim": 0.32459
+    "diffPercent": 27.7904,
+    "ssim": 0.603726
   },
   "desktop-1920/full-page": {
     "referenceDimensions": {
@@ -203,10 +203,10 @@
       "height": 4616
     },
     "pixelmatchThreshold": 0.1,
-    "diffPixels": 1511489,
+    "diffPixels": 1014,
     "totalPixels": 8862720,
-    "diffPercent": 17.0545,
-    "ssim": 0.859191
+    "diffPercent": 0.0114,
+    "ssim": 0.99415
   },
   "desktop-1280/hero": {
     "referenceDimensions": {
@@ -222,10 +222,10 @@
       "height": 800
     },
     "pixelmatchThreshold": 0.1,
-    "diffPixels": 195234,
+    "diffPixels": 0,
     "totalPixels": 1024000,
-    "diffPercent": 19.0658,
-    "ssim": 0.557182
+    "diffPercent": 0,
+    "ssim": 0.994557
   },
   "desktop-1280/full-page": {
     "referenceDimensions": {
@@ -241,10 +241,10 @@
       "height": 4336
     },
     "pixelmatchThreshold": 0.1,
-    "diffPixels": 6018,
+    "diffPixels": 658,
     "totalPixels": 5550080,
-    "diffPercent": 0.1084,
-    "ssim": 0.994362
+    "diffPercent": 0.0119,
+    "ssim": 0.99571
   },
   "tablet-768/hero": {
     "referenceDimensions": {
@@ -260,10 +260,10 @@
       "height": 1024
     },
     "pixelmatchThreshold": 0.1,
-    "diffPixels": 4184,
+    "diffPixels": 0,
     "totalPixels": 786432,
-    "diffPercent": 0.532,
-    "ssim": 0.989984
+    "diffPercent": 0,
+    "ssim": 0.996288
   },
   "tablet-768/full-page": {
     "referenceDimensions": {
@@ -279,10 +279,10 @@
       "height": 4626
     },
     "pixelmatchThreshold": 0.1,
-    "diffPixels": 5198,
+    "diffPixels": 1014,
     "totalPixels": 3552768,
-    "diffPercent": 0.1463,
-    "ssim": 0.995352
+    "diffPercent": 0.0285,
+    "ssim": 0.996748
   },
   "mobile-390/hero": {
     "referenceDimensions": {
@@ -298,10 +298,10 @@
       "height": 844
     },
     "pixelmatchThreshold": 0.1,
-    "diffPixels": 3366,
+    "diffPixels": 0,
     "totalPixels": 329160,
-    "diffPercent": 1.0226,
-    "ssim": 0.985229
+    "diffPercent": 0,
+    "ssim": 0.997082
   },
   "mobile-390/full-page": {
     "referenceDimensions": {
@@ -317,9 +317,9 @@
       "height": 4308
     },
     "pixelmatchThreshold": 0.1,
-    "diffPixels": 3619,
+    "diffPixels": 253,
     "totalPixels": 1680120,
-    "diffPercent": 0.2154,
-    "ssim": 0.98453
+    "diffPercent": 0.0151,
+    "ssim": 0.986843
   }
 }

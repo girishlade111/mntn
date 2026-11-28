@@ -1,0 +1,32 @@
+[
+  {
+    "id": "hero-parallax-mountains",
+    "componentId": "LayeredMountainHero",
+    "referenceRoute": "/",
+    "technology": "Webflow IX2 continuous PAGE_SCROLL (reconstructed with passive scroll + rAF)",
+    "trigger": "window.scrollY / (scrollHeight - innerHeight) from 0% to 20%",
+    "initialState": {
+      "hg": "translate3d(0, 0%, 0)",
+      "mg": "translate3d(0, 0%, 0)",
+      "vg": "translate3d(0, 0%, 0)",
+      "heroContent": { "transform": "translate3d(0, 0%, 0)", "opacity": 1 }
+    },
+    "finalState": {
+      "hg": "translate3d(0, -60%, 0)",
+      "mg": "translate3d(0, -30%, 0)",
+      "vg": "translate3d(0, -10%, 0)",
+      "heroContent": { "transform": "translate3d(0, -60%, 0)", "opacity": 0 }
+    },
+    "scrollStart": "0%",
+    "scrollEnd": "20%",
+    "interpolation": "linear keyframe interpolation with exponential smoothing",
+    "reverseBehavior": "reversible-exact",
+    "reducedMotionBehavior": "transforms disabled, opacity locked at 1",
+    "evidencePaths": [
+      "research/reference/js/ix2-raw.txt",
+      "research/reference/captures/primary/parallax-samples.json"
+    ],
+    "implementationPath": "src/animations/heroParallax.ts",
+    "verificationStatus": "verified-by-visual-regression"
+  }
+]

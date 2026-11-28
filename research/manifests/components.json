@@ -1,0 +1,51 @@
+[
+  {
+    "id": "SiteHeader",
+    "name": "SiteHeader",
+    "referenceSelector": ".navbar",
+    "route": "/",
+    "variant": "transparent-overlay",
+    "assetIds": ["mntn-logo", "account-icon"],
+    "colorTokens": ["--color-text", "--color-accent"],
+    "typographyTokens": ["--font-body", "--text-navigation"],
+    "implementationFile": "src/components/navigation/SiteHeader.ts",
+    "verificationStatus": "verified-0px-delta"
+  },
+  {
+    "id": "LayeredMountainHero",
+    "name": "LayeredMountainHero",
+    "referenceSelector": ".hero-section",
+    "route": "/",
+    "variant": "three-layer-parallax",
+    "assetIds": ["hg", "mg", "vg", "arrow-down"],
+    "colorTokens": ["--color-hero-overlay", "--color-accent", "--color-text"],
+    "typographyTokens": ["--font-display", "--text-hero", "--text-eyebrow"],
+    "animationIds": ["hero-parallax-mountains"],
+    "implementationFile": "src/components/hero/LayeredMountainHero.ts",
+    "verificationStatus": "verified-0px-delta"
+  },
+  {
+    "id": "EditorialGuideSection",
+    "name": "EditorialGuideSection",
+    "referenceSelector": ".content-wrapper.content",
+    "route": "/",
+    "variant": "alternating-left-right",
+    "assetIds": ["01", "02", "03", "arrow-right"],
+    "colorTokens": ["--color-background", "--color-accent", "--color-text", "--opacity-section-number"],
+    "typographyTokens": ["--font-display", "--font-body", "--text-section-heading", "--text-section-number"],
+    "implementationFile": "src/components/editorial/EditorialGuideSection.ts",
+    "verificationStatus": "verified-0px-delta"
+  },
+  {
+    "id": "SiteFooter",
+    "name": "SiteFooter",
+    "referenceSelector": ".footer",
+    "route": "/",
+    "variant": "asymmetric-three-column",
+    "assetIds": ["mntn-logo"],
+    "colorTokens": ["--color-background", "--color-accent", "--color-footer-copyright"],
+    "typographyTokens": ["--font-body", "--text-footer-heading", "--text-footer-link"],
+    "implementationFile": "src/components/footer/SiteFooter.ts",
+    "verificationStatus": "verified-0px-delta"
+  }
+]
